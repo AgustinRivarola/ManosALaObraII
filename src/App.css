@@ -1,0 +1,72 @@
+/* Centrar todo en la pantalla */
+#root {
+  display: flex;
+  justify-content: center;
+  padding-top: 50px;
+  font-family: sans-serif;
+}
+
+.container {
+  width: 100%;
+  max-width: 500px; /* Para que no sea gigante */
+  border: 1px solid #ddd;
+  padding: 20px;
+  border-radius: 8px;
+  background-color: #f9f9f9;
+}
+
+.title {
+  text-align: center;
+  margin-bottom: 20px;
+  font-size: 1.5rem;
+}
+
+/* Grupo del Input + Botón ADD */
+.input-container {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.task-input {
+  flex-grow: 1; /* Ocupa todo el espacio disponible */
+  padding: 10px;
+  font-size: 1rem;
+}
+
+.add-btn {
+  padding: 10px 20px;
+  cursor: pointer;
+  background-color: white;
+  border: 1px solid black;
+  font-weight: bold;
+}
+
+/* Lista de tareas */
+.task-list {
+  list-style: none; /* Quita los puntos de la lista */
+  padding: 0;
+}
+
+.task-item {
+  display: flex;
+  justify-content: space-between; /* Separa texto del botón eliminar */
+  align-items: center;
+  border: 1px solid black;
+  padding: 10px;
+  margin-bottom: 10px;
+  background-color: white;
+}
+
+.task-content {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.delete-btn {
+  background: none;
+  border: 1px solid #ccc;
+  cursor: pointer;
+  padding: 5px 10px;
+}
